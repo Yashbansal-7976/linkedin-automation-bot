@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LinkedIn Mock Login</title>
+    <style>
+        body { font-family: sans-serif; background: #f3f2ef; padding: 50px; }
+        .card { background: white; padding: 30px; border-radius: 8px; width: 300px; margin: 0 auto; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        input { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .btn__primary--large { width: 100%; background: #0a66c2; color: white; padding: 10px; border: none; border-radius: 20px; font-weight: bold; cursor: pointer; }
+        .search-results { margin-top: 50px; text-align: center; }
+        .profile { background: white; padding: 20px; margin: 10px auto; width: 500px; border: 1px solid #ddd; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; }
+        button { background: white; border: 1px solid #0a66c2; color: #0a66c2; padding: 5px 15px; border-radius: 15px; font-weight: bold; cursor: pointer; }
+        button:hover { background: #eef3f8; }
+    </style>
+</head>
+<body>
+
+    <div id="login-section" class="card">
+        <h2>Sign in</h2>
+        <input type="text" id="username" placeholder="Email or Phone">
+        <input type="password" id="password" placeholder="Password">
+        <button class="btn__primary--large" onclick="login()">Sign in</button>
+    </div>
+
+    <div id="search-section" class="search-results" style="display:none;">
+        <h2>Search Results: "Recruiter"</h2>
+        
+        <div class="profile">
+            <span>John Doe - Tech Recruiter</span>
+            <button onclick="this.innerText='Pending'; this.style.color='gray'">Connect</button>
+        </div>
+        <div class="profile">
+            <span>Jane Smith - HR Manager</span>
+            <button onclick="this.innerText='Pending'; this.style.color='gray'">Connect</button>
+        </div>
+        <div class="profile">
+            <span>Bob Johnson - Talent Acquisition</span>
+            <button onclick="this.innerText='Pending'; this.style.color='gray'">Connect</button>
+        </div>
+    </div>
+
+    <script>
+        function login() {
+     
+            document.getElementById('login-section').style.display = 'none';
+            document.getElementById('search-section').style.display = 'block';
+            
+            
+            const fakeNav = document.createElement('div');
+            fakeNav.className = 'global-nav__me-photo';
+            document.body.appendChild(fakeNav);
+        }
+    </script>
+</body>
+</html>

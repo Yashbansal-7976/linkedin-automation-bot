@@ -1,0 +1,13 @@
+# Credentials
+.env
+
+# Database
+*.db
+*.sqlite
+
+# Compiled Binary
+*.exe
+*.test
+
+# Go Dependencies (Optional, usually good to ignore vendor)
+vendor/
